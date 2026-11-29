@@ -42,8 +42,8 @@ As aulas serão todas ministradas presencialmente. Todos os slides e vídeos uti
 - **11/11** - Aula 24: Entrega do TP2; [Disponibilização do TP3](trabalhos/tp03/descricao.md)
 - **16/11** - Aula 25: [Listas de prioridades](aulas/aula_25.pdf)
 - **18/11** - Aula 26: [Listas de prioridades com heaps](aulas/aula_26.pdf)
-- **30/11** - Aula 27: Tabelas hash
-- **02/12** - Aula 28: Tabelas hash - parte 2
+- **30/11** - Aula 27: [Tabelas hash](aulas/aula_27.pdf)
+- **02/12** - Aula 28: [Tabelas hash - parte 2](aulas/aula_28.pdf)
 - **07/12** - Aula 29: Preparação do TP3
 - **09/12** - Aula 30: Entrega do TP3
 - **14/12** - Aula 31: Entrega do trabalho de recuperação de aprendizagem
