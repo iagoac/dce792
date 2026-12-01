@@ -24,9 +24,9 @@ As tabelas hash deverão ter um tamanho $M = 1200$. O código deverá contabiliz
 Neste trabalho cada grupo deverá implementar um único código contendo os algoritmos das três tabelas hash. Este código deverá receber como parâmetro (utilizando *argc* e *argv*) o nome do arquivo *.csv* contendo o arquivo *jogadores.csv*. A saída deverá ser explicitamente como definido mais abaixo neste texto.
 
 Cada grupo deverá desenvolver um documento `.pdf` contendo as seguintes seções:
-1. **Introdução:** introduzir e definir o problema de balanceamento de árvore.
+1. **Introdução:** introduzir e definir o problema de *hashing* e a estrutura de dados *hash*.
 2. **Algoritmos e estruturas de dados:** descrever as estruturas utilizadas, principalmente os métodos de rotação e todos os diferentes casos necessários.
-3. **Análise dos resultados:** comparar o tempo de inserção e remoção das três árvores em cenários distintos. Recomenda-se a utilização de gráficos e tabelas.
+3. **Análise dos resultados:** comparar o tempo de inserção e remoção das três algoritmos de tabela hash em cenários distintos. Recomenda-se a utilização de gráficos e tabelas.
 4. **Makefile e Compilação:** descrição do Makefile utilizado e instruções para compilação do código.
 
 O código deverá ser desenvolvido na **linguagem C**. O código deverá ser entregue em um único arquivo `.zip` contendo um cabeçalho com o nome dos integrantes do grupo. Todo o código deverá, obrigatoriamente, compilar com um arquivo `Makefile` que deverá ser enviado em conjunto com o código.
